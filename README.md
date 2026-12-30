@@ -1,84 +1,54 @@
 # Neev Savla
 
-**Cyber Security Engineering Student @ SAKEC '28 · Full-Stack Developer · Mumbai**
+**Cyber Security Engineering student at SAKEC, Mumbai (2024–2028) · Software developer**
 
-Building full-stack web applications, cybersecurity tools, and AI-assisted systems. Second-year student with real internship and project experience.
+I build full-stack web applications, cybersecurity tools and AI-assisted systems. I'm looking for internships in software engineering, full-stack development and cybersecurity engineering.
 
----
+## Featured projects
 
-## What I'm Working On
+### [Election Guide India](https://election-guide-india.vercel.app/) · [Code](https://github.com/neev21-alt/Election-Guide-India)
 
-- **PhishPulse** — Full-stack cybersecurity awareness platform with phishing attack simulations and gamified training
-- **SentinelAI** — AI-powered detection system for phishing attempts, deepfake media, and cyber threats
-- **Election Guide India** — Multilingual AI civic-tech assistant deployed on Vercel (submitted to Google Build with AI Hackathon 2026)
+AI election assistant in English and Hindi, with voice input, speech output and an EVM and VVPAT simulator. Submitted to Google's Build with AI hackathon, April 2026. `React` `Gemini 2.5 Flash` `Web Speech API` `Web Audio API` `HTML5 Canvas`
 
----
+### [SentinelAI](https://github.com/neev21-alt/SentinelAI)
 
-## Tech Stack
+AI-powered system for detecting phishing attempts, deepfake media and cyber threats. Submitted to the Intel AI Global Impact Festival 2025. `Python` `Machine learning`
 
-| Category | Technologies |
-|---|---|
-| **Languages** | JavaScript · TypeScript · Python · Java · SQL |
-| **Frontend** | React · Vite · TailwindCSS · Framer Motion · HTML5 |
-| **Backend** | Node.js · Express · FastAPI · JWT · REST APIs |
-| **Databases** | MySQL · JDBC · Schema Design |
-| **APIs & Tools** | Gemini API · Web Speech API · Web Audio API · Zustand |
-| **DevOps** | Git · GitHub · Vercel · npm |
-| **Security** | Ethical Hacking · Secure Auth · SQL Injection Prevention · Session Analysis |
+### [Student Management System](https://github.com/neev21-alt/Student-Management-System)
 
----
+Java desktop app with admin login, using JDBC prepared statements against SQL injection and environment variables for credentials. `Java` `Swing` `JDBC` `MySQL`
 
-## Featured Projects
+## Tech stack
 
-### [PhishPulse](https://github.com/neev21-alt/PhishPulse) — Cybersecurity Simulation Platform
-React · TypeScript · Python FastAPI · TailwindCSS · Framer Motion · Zustand
-
-Interactive cybersecurity awareness platform with 20+ node attack visualization, gamified mission progression, and real-time phishing scenario simulation.
-
----
-
-### [Election Guide India](https://election-guide-india.vercel.app) — AI Civic Tech Portal
-React · Gemini 2.5 Flash · Web Speech API · Web Audio API · HTML5 Canvas
-
-Deployed multilingual AI election assistant (English/Hindi) with interactive EVM & VVPAT simulator and voice input/output. Submitted to Google Build with AI Hackathon, Apr 2026.
-
----
-
-### [SentinelAI](https://github.com/neev21-alt/SentinelAI) — AI Threat Detection System
-Python · ML Classification · Security Analysis
-
-AI-powered system for detecting phishing attempts, deepfake media, and cyber threats. Submitted to Intel AI Global Impact Festival 2025.
-
----
-
-### [Student Management System](https://github.com/neev21-alt/Student-Management-System) — Secure CRUD App
-Java · MySQL · Swing · JDBC
-
-Role-based authentication system with parameterized queries preventing SQL injection, server-side input validation, and normalized database schemas.
-
----
+| Area      | Technologies                                                                       |
+| --------- | ---------------------------------------------------------------------------------- |
+| Languages | Java, JavaScript, TypeScript, Python, SQL                                          |
+| Frontend  | React, Vite, HTML, CSS, Tailwind CSS, Framer Motion                                |
+| Backend  | Node.js, Express, FastAPI, JWT, REST APIs                                          |
+| Data      | MySQL, JDBC, schema design                                                         |
+| Tools     | Git, GitHub, Vercel, npm                                                           |
+| APIs      | Gemini, Web Speech, Web Audio                                                      |
+| Security  | Ethical hacking, secure authentication, SQL injection prevention, session analysis |
 
 ## Experience
 
-**Frontend Developer Intern — CodeSprint Tech** *(Sept – Oct 2025)*
-Delivered responsive interfaces for 4+ client projects using HTML, CSS, JavaScript under Agile sprint workflows.
+- **Owner and Web Developer, [Kaven Web Studio](https://www.kavenwebstudio.cv/)**: mobile-first websites for cafés, gyms and local shops
+- **Python Full Stack Virtual Intern, EduSkills and AICTE** (Jun–Aug 2026)
+- **JavaScript Developer Intern, CodeSprint Technologies** (Sep–Oct 2025): responsive interfaces for 4+ client projects in Agile sprints
 
----
+## Hackathons and CTFs
+
+- Ziro Agentic AI Hackathon 2026 (Team NULL VOID): built a working AI agent that cleared jury validation
+- PromptWars Virtual 2026: submitted a verified generative AI solution
+- BYPASS CTF 2025, DUCKERZ CTF 2026, Sentinel CTF 2025
 
 ## Certifications
 
-- CCNA: Introduction to Networks — Cisco Networking Academy (2025)
-- CyberPeace First Responders Training — CyberPeace Foundation (2025)
-- OS Basics — Cisco Networking Academy (2025)
-- C Programming — IIT Bombay (92.5%)
-- Python — IIT Bombay Spoken Tutorial (90%)
-
----
+- Digital Forensics Analyst, NSQF Level 6 (Marcraft, 2026)
+- Cisco: CCNA Introduction to Networks, Ethical Hacker, Cybersecurity Essentials, Data Analytics Essentials, Operating Systems Basics
+- IIT Bombay: C (92.5%), HTML (90%)
+- CyberPeace First Responders Training (2025)
 
 ## Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Neev_Savla-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/neev-savla-bb09b632b/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-neev21--alt.github.io-1A1A2E?style=flat&logo=github)](https://neev21-alt.github.io/Portfolio/)
-[![Email](https://img.shields.io/badge/Email-neev.savla24@sakec.ac.in-D14836?style=flat&logo=gmail)](mailto:neev.savla24@sakec.ac.in)
-
-**Open to internships in Software Engineering · Full-Stack Development · Cybersecurity Engineering**
+[LinkedIn](https://www.linkedin.com/in/neev-savla/) · [Portfolio](https://portfolio-neev21-alts-projects.vercel.app/) · [Email](mailto:neevsavla05@gmail.com)
